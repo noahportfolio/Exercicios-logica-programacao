@@ -11,10 +11,15 @@ Depois, crie um método chamado atacar dentro dessa classe que retorne a frase e
 '''
 
 class Heroi:
-    def __init__(self, nome: str, classe_jogo:str):
-        self.nome: nome
-        self.classe__jogo:  classe_jogo
 
-    def atacar(self):
-        return f"{self.nome} usou ataque especial de {self.classe__jogo} !"
-        
+  def __init__(self, nome: str, classe_jogo: str):
+    self.nome = nome
+    self.classe_jogo = classe_jogo
+
+  def atacar(self):
+    return f"{self.nome} usou ataque especial de {self.classe_jogo}!"
+
+
+
+heroi_1 = Heroi("Arthas", "Guerreiro")
+print(heroi_1.atacar())
