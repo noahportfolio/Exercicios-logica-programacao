@@ -1,0 +1,104 @@
+/*
+DESAFIO - SQL(Mysql) - CRIAR UM BANCO DE DADOS
+
+
+Crie um banco de dados chamado neurovengers_mvp apenas se ele ainda não existir. 
+Configure o conjunto de caracteres para aceitar emojis e acentos (utf8mb4) e ordenação utf8mb4_unicode_ci.
+Depois, selecione esse banco para uso.
+
+Dica: Use CREATE DATABASE IF NOT EXISTS e, em seguida, USE.
+
+
+RESPOSTA:
+
+CREATE DATABASE IF NOT EXISTS neurovengers_mvp
+  CHARACTER SET utf8mb4
+  COLLATE utf8mb4_unicode_ci;
+
+USE neurovengers_mvp;
+
+
+EXPLICAÇÃO PASSO A PASSO DA RESPOSTA:
+
+CREATE DATABASE
+
+O que é: 
+O comando que cria um banco de dados novo no servidor 
+(Imagine pasta principal onde ficarão guardadas todas as tabelas de um projeto).
+Regra ao usar CREATE DATABASE: Sempre vem no início ao criar um banco novo.
+
+IF NOT EXISTS
+
+O que é: Significa "se ainda não existir".
+Por que importa: Se o banco neurovengers_mvp já tiver sido criado antes, 
+o MySQL apenas ignora esse comando em vez de travar e mostrar um erro.
+Regra ao usar IF NOT EXISTS: Coloque logo após CREATE DATABASE sempre que quiser rodar o script mais de uma vez com segurança.
+
+
+neurovengers_mvp
+
+O que é: O nome que você escolheu para o seu banco de dados.
+Regras:
+Não use espaços nem acentos no nome do banco 
+(use letras minúsculas, números e sublinhado _, como neurovengers_mvp).
+Esse nome é definido por você — se quisesse chamar de controle_caixa, funcionaria igual.
+
+CHARACTER SET utf8mb4
+
+O que é: Define o conjunto de caracteres (quais letras, símbolos e emojis o banco consegue armazenar).
+Por que utf8mb4: É o padrão completo para português e idiomas modernos. 
+Aceita acentos (ç, ã, é), símbolos e até emojis. Se usar um padrão antigo (como latin1), 
+alguns caracteres especiais podem virar ? ou dar erro.
+Regra: Escreva exatamente CHARACTER SET utf8mb4.
+
+COLLATE utf8mb4_unicode_ci
+
+O que é: Define as regras de comparação e ordenação do texto 
+(como o banco organiza letras em ordem alfabética e compara textos iguais ou diferentes).
+O que cada parte significa:
+utf8mb4: mesma família do CHARACTER SET acima (obrigatório bater com ele).
+unicode: segue regras linguísticas internacionais mais precisas para acentos e caracteres especiais.
+_ci (Case Insensitive): significa que não diferencia maiúsculas de minúsculas nas buscas/comparações 
+(por exemplo, 'Ana' e 'ana' são tratados como equivalentes em comparações).
+Regra: Escreva exatamente COLLATE utf8mb4_unicode_ci.
+
+; (ponto e vírgula)
+O que é: O fim do comando.
+Por que importa: Avisa ao MySQL que a instrução de criar o banco terminou e já pode ser executada. 
+Sem ele, o interpretador pode esperar mais linhas antes de rodar.
+
+
+Sobre essa parte, chamarei de Bloco 2 : É para selecionar o banco de dados
+
+USE neurovengers_mvp;
+
+
+USE
+O que é: 
+O comando que entra no banco de dados escolhido e o define como o banco ativo da sua sessão atual.
+Por que importa: Criar o banco (CREATE DATABASE) não abre ele automaticamente. 
+Sem USE neurovengers_mvp;, se você tentar criar uma tabela depois, 
+o MySQL pode dar erro dizendo que nenhum banco foi selecionado.
+
+neurovengers_mvp
+O que é: O mesmo nome do banco criado no primeiro bloco.
+Regra: Precisa ser idêntico ao nome criado no CREATE DATABASE (respeitando as mesmas letras e _).
+
+; (ponto e vírgula)
+O que é: Marca o encerramento do comando USE.
+
+
+RESUMÃO:
+
+
+Crie o banco com segurança: CREATE DATABASE IF NOT EXISTS <nome_do_banco>
+Garanta acentos e ordenação correta: CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci
+Feche o comando: ;
+Entre no banco antes de criar tabelas: USE <mesmo_nome_do_banco>;
+Observação sobre quebras de linha e maiúsculas: 
+No SQL, quebras de linha e espaços extras entre palavras-chave (CREATE, DATABASE, USE)
+servem apenas para deixar o código legível. 
+O mais importante é manter a ordem das palavras, os nomes iguais (neurovengers_mvp) 
+e o ponto e vírgula (;) ao final de cada comando.
+
+*/

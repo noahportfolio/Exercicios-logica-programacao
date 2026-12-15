@@ -1,0 +1,30 @@
+/*O que cada comando SQL faz ? Escreva abaixo sua resposta: 
+
+1- CREATE TABLE
+2-INT UNSIGNED
+3-AUTO_INCREMENT
+4-PRIMARY KEY
+5-NOT NULL
+6-ENUM(...)
+7-VARCHAR(N)
+8-DECIMAL(12, 2)
+9-CHECK (valor > 0)
+10-CREATE INDEX
+
+Respostas : 
+
+Comando	                Para que serve em palavras simples
+
+CREATE TABLE	        Cria a planilha no banco de dados
+INT UNSIGNED	        Número inteiro positivo
+AUTO_INCREMENT	        Numera sozinho (1, 2, 3...)
+PRIMARY KEY	            Identidade única da linha
+NOT NULL	            Campo obrigatório (não aceita vazio)
+ENUM(...)	            Lista fechada de opções permitidas
+VARCHAR(N)	            Texto com limite máximo de N letras
+DECIMAL(12, 2)	        Número com centavos para dinheiro
+FOREIGN KEY	            Conecta esta tabela com outra tabela
+CHECK (valor > 0)	    Trava que só deixa passar valores maiores que zero
+CREATE INDEX	        Atalho para deixar as pesquisas mais rápidas
+
+*/
