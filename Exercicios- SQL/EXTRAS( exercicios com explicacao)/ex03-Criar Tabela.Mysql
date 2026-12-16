@@ -1,0 +1,126 @@
+/*
+Desafio 3. Criar a tabela 
+
+Crie a tabela usuarios (se ainda não existir) com estas primeiras colunas:
+
+id: número inteiro sem sinal (INT UNSIGNED), que aumenta sozinho (AUTO_INCREMENT) 
+e é a chave primária (PRIMARY KEY).
+nome: texto de até 120 caracteres, obrigatório (NOT NULL).
+email: texto de até 180 caracteres, obrigatório e não pode repetir (UNIQUE).
+
+Dica: Separe cada coluna por vírgula dentro dos parênteses CREATE TABLE IF NOT EXISTS usuarios (...).
+
+
+RESPOSTA :
+
+CREATE TABLE IF NOT EXISTS usuarios (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  nome VARCHAR(120) NOT NULL,
+  email VARCHAR(180) NOT NULL UNIQUE
+);
+
+
+Explicação passo a passo
+
+CREATE TABLE
+O que é: O comando que cria uma tabela dentro do banco de dados ativo.
+Regra: Sempre vem no início quando você quer criar uma tabela nova.
+
+IF NOT EXISTS
+O que é: Significa "se ainda não existir".
+Regra: Se a tabela usuarios já estiver criada, o MySQL não dá erro nem apaga nada, ele apenas segue em frente.
+
+usuarios
+O que é: O nome da tabela.
+Regras: Use letras minúsculas, sem espaços nem acentos (se precisar separar palavras, use _). 
+Esse nome é escolhido por você.
+
+( e );
+O que são: Os parênteses ( e ) abrem e fecham a lista de colunas da tabela. 
+O ponto e vírgula ; 
+no final avisa ao MySQL que o comando terminou e já pode ser executado.
+
+Em (Primeira coluna)... id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+
+Imagine que essa coluna é a identidade única de cada usuário (como o número do CPF ou da matrícula).
+
+id 
+Significa :Nome da coluna. Em tabelas, id é o padrão mais comum para identificar cada registro.
+
+INT
+Significa :Integer (número inteiro, sem casas decimais: 1, 2, 3...).
+
+UNSIGNED
+Significa: "sem sinal negativo". Garante que o número só seja positivo ou zero (nunca -1, -2...), 
+dobrando o limite máximo de números positivos disponíveis em relação a um INT comum.
+
+AUTO_INCREMENT 
+Significa: Faz o MySQL gerar o número sozinho (1, depois 2, depois 3...) a cada novo usuário inserido. 
+Você não precisa digitar esse número manualmente.
+
+PRIMARY KEY
+Significa: Chave Primária. 
+Marca essa coluna como o identificador principal da linha: o banco não permite dois usuários com o mesmo id 
+e não deixa esse campo vazio.
+
+, (vírgula no final)
+Separa a primeira coluna da próxima coluna na linha de baixo.
+
+Nessa segunda coluna ...   nome VARCHAR(120) NOT NULL,
+
+Essa coluna guarda o nome da pessoa.
+
+nome
+significa: Nome da coluna.
+
+VARCHAR(120)
+Significa Tipo de dado para texto de tamanho variável, 
+com limite máximo de 120 caracteres (letras, espaços, números ou símbolos). 
+É "variável" porque, se alguém digitar "Ana" (3 letras), 
+o banco não desperdiça espaço reservando 120 letras fixas mas bloqueia se alguém tentar passar de 120.
+
+NOT NULL
+ Significa "não nulo", ou seja, campo obrigatório. 
+ O MySQL impede salvar um usuário se o nome ficar vazio/nulo.
+
+, (vírgula no final)
+Significa: Separa esta coluna da última coluna abaixo.
+
+E por fim a terceira coluna que é essa coluna guarda o e-mail do usuário.
+
+email VARCHAR(180) NOT NULL UNIQUE
+
+email
+Significa: Nome da coluna.
+
+VARCHAR(180)
+Significa : Texto de tamanho variável de até 180 caracteres 
+(endereços de e-mail podem ser longos, por isso o limite maior que o do nome).
+
+NOT NULL
+Significa: Torna o e-mail obrigatório (não pode ficar vazio/nulo).
+
+UNIQUE
+Significa: Garante que o valor seja único na tabela. 
+Se já existir um usuário com ana@exemplo.com e alguém tentar cadastrar outro com o mesmo e-mail,
+o MySQL bloqueia e avisa que houve duplicidade.
+
+OBSERVAÇÃO !!!
+Sem vírgula aqui: Como é a última coluna antes de fechar a tabela, 
+não se coloca vírgula depois de UNIQUE.
+
+
+RESUMÃO GERAL
+
+Abra a tabela: CREATE TABLE IF NOT EXISTS <nome_da_tabela> (
+
+Crie a chave principal automática: <coluna_id> INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+
+Crie colunas de texto obrigatórias: <coluna_texto> VARCHAR(<limite>) NOT NULL,
+
+Exija valor único quando fizer sentido: adicione UNIQUE na coluna que não pode repetir.
+
+Lembre-se das vírgulas: coloque , entre as colunas, 
+e nunca coloque vírgula logo após a última coluna antes do );.
+
+*/

@@ -95,6 +95,7 @@ Crie o banco com segurança: CREATE DATABASE IF NOT EXISTS <nome_do_banco>
 Garanta acentos e ordenação correta: CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci
 Feche o comando: ;
 Entre no banco antes de criar tabelas: USE <mesmo_nome_do_banco>;
+
 Observação sobre quebras de linha e maiúsculas: 
 No SQL, quebras de linha e espaços extras entre palavras-chave (CREATE, DATABASE, USE)
 servem apenas para deixar o código legível. 
