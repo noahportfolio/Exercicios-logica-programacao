@@ -57,3 +57,7 @@ Rather than keeping isolated files without context, I organized the material int
 
 git clone [https://github.com/noahportfolio/Exercicios-logica-programacao.git](https://github.com/noahportfolio/Exercicios-logica-programacao.git)
 
+
+Open the folder matching the language or database you want to inspect.
+
+Browse Categorias, EXTRAS, or MiniProjetos / Mini Projetos
