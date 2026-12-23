@@ -47,8 +47,6 @@ Rather than keeping isolated files without context, I organized the material int
 ### Tracks Overview
 
 
-
-
 | Track | Folder | Main Sections |
 | :--- | :--- | :--- |
 | **C++** | `C++` | `Categorias`, `EXTRAS`, `MiniProjetos` |
@@ -72,25 +70,36 @@ git clone [https://github.com/noahportfolio/Exercicios-logica-programacao.git](h
 
 
 
-Sobre Este Repositório
 
-Este repositório reúne minha prática de lógica de programação, fundamentos de linguagens, consultas SQL e pequenos projetos práticos em diferentes tecnologias (C++, SQL, Go, Java, JavaScript e Python).
+---
+
+### Arquivo 2: `README.pt-br.md` (Português)
+
+```markdown
+<div align="right">
+  <a href="./README.md">English</a> | <strong>Português</strong>
+</div>
+
+# 💻 Hub Multilinguagem de Código e Resolução de Problemas
+
+### Sobre Este Repositório
+
+Este repositório reúne minha prática de lógica de programação, fundamentos de linguagens, consultas SQL e pequenos projetos práticos em diferentes tecnologias (`C++`, `SQL`, `Go`, `Java`, `JavaScript` e `Python`).
 
 Em vez de deixar códigos soltos sem organização, estruturei o conteúdo em divisões recorrentes para mostrar na prática como eu estudo, organizo arquivos e resolvo problemas:
+* **Organização por etapa:** Conteúdos divididos entre tópicos/exercícios (`Categorias`), materiais complementares (`EXTRAS`) e aplicações práticas (`MiniProjetos` / `Mini Projetos`).
+* **Explicação técnica:** Em `Exercicios- SQL`, a pasta de extras traz exercícios resolvidos e explicados (como comandos, criação de banco de dados e criação de tabela), reforçando o entendimento além de apenas rodar o código.
+* **Vivência em múltiplas linguagens:** Contato prático com diferentes ecossistemas e paradigmas—de linguagens compiladas e tipadas (`C++`, `Go`, `Java`) a linguagens muito usadas em automação, dados e web (`Python`, `JavaScript`) e bancos relacionais (`SQL`).
 
-Organização por etapa: Conteúdos divididos entre tópicos/exercícios (Categorias), materiais complementares (EXTRAS) e aplicações práticas (MiniProjetos / Mini Projetos).
-Explicação técnica: Em Exercicios- SQL, a pasta de extras traz exercícios resolvidos e explicados (como comandos, criação de banco de dados e criação de tabela), reforçando o entendimento além de apenas rodar o código.
-Vivência em múltiplas linguagens: Contato prático com diferentes ecossistemas e paradigmas—de linguagens compiladas e tipadas (C++, Go, Java) a linguagens muito usadas em automação, dados e web (Python, JavaScript) e bancos relacionais (SQL).
+### Estrutura do Repositório
 
-
-Estrutura do Repositório
-
+```text
 ├── C++/
 │   ├── Categorias/
 │   ├── EXTRAS/
 │   └── MiniProjetos/
 ├── Exercicios- SQL/
-│   └── EXTRAS( exercicios co.../     # Exercícios de SQL resolvidos e explicados (ex.: comandos, criar BD e tabela)
+│   └── EXTRAS( exercicios co.../     # Exercícios de SQL resolvidos e explicados
 ├── Go/
 │   ├── Categorias/
 │   ├── EXTRAS/
@@ -107,24 +116,27 @@ Estrutura do Repositório
 │   ├── Categorias/
 │   ├── EXTRAS/
 │   └── Mini Projetos/
-└── README.md
+├── README.md
+└── README.pt-br.md
 ```
 
-###Visão Geral das Trilhas
+### Visão Geral das Trilhas
 
-Trilha	Pasta	Seções Principais
-C++	C++	Categorias, EXTRAS, MiniProjetos
-SQL	Exercicios- SQL	EXTRAS (exercícios resolvidos e explicados, ex.: ex01-Comandos.Mysql, ex02. Criar banco de dados. Mysql, ex03-Criar Tabela.Mysql)
-Go	Go	Categorias, EXTRAS, MiniProjetos
-Java	JAVA	Categorias, EXTRAS, MiniProjetos
-JavaScript	JAVASCRIPT	Categorias, EXTRAS, MiniProjetos
-Python	PYTHON	Categorias, EXTRAS, Mini Projetos
+| Trilha | Pasta | Seções Principais |
+| :--- | :--- | :--- |
+| **C++** | `C++` | `Categorias`, `EXTRAS`, `MiniProjetos` |
+| **SQL** | `Exercicios- SQL` | `EXTRAS` (exercícios resolvidos e explicados, ex.: , `ex01-Comandos.Mysql`, `ex02. Criar banco de dados. Mysql`, `ex03-Criar Tabela.Mysql`) |
+| **Go** | `Go` | `Categorias`, `EXTRAS`, `MiniProjetos` |
+| **Java** | `JAVA` | `Categorias`, `EXTRAS`, `MiniProjetos` |
+| **JavaScript** | `JAVASCRIPT` | `Categorias`, `EXTRAS`, `MiniProjetos` |
+| **Python** | `PYTHON` | `Categorias`, `EXTRAS`, `Mini Projetos` |
 
 ### Como Explorar
-1- Clone o repositório:
+1-Clone o repositório:
 
 git clone [https://github.com/noahportfolio/Exercicios-logica-programacao.git](https://github.com/noahportfolio/Exercicios-logica-programacao.git)
 
-2. Acesse a pasta da linguagem ou do banco de dados que você quer conferir.
 
-3. Entre em Categorias, EXTRAS ou MiniProjetos / Mini Projetos.
+2-Acesse a pasta da linguagem ou do banco de dados que você quer conferir.
+
+3-Entre em Categorias, EXTRAS ou MiniProjetos / Mini Projetos.
